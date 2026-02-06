@@ -284,6 +284,7 @@ nav svg{
     background-color: #1b1913;
     display: flex;
     justify-content: space-evenly;
+    flex-wrap: wrap;
     border-radius: 7px;
 }
 
@@ -296,6 +297,7 @@ nav svg{
     gap: 20px;
     padding-left: 20px;
 }
+
 
 .left-join h3{
     font-size: 22px;
@@ -311,10 +313,11 @@ nav svg{
 .right-join img{
     padding: 18px;
     max-width: 745px;
+    object-fit: cover;
 }
 
 .download-section {
-    margin: 150px;
+    margin: 140px;
 
     display: flex;
     flex-direction: column;
@@ -335,5 +338,64 @@ nav svg{
     background-color: #f0f0f0;
 }
 
+/* footer section */
+.footer{
+    background-color: #1b1913;
+    padding: 40px 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(223px,1fr));
+}
 
+.footer div ul{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+}
 
+.footer div h3{
+    font-size: 14px;
+    color: #999896;
+}
+
+.footer div li a:hover {
+    cursor: pointer;
+}
+
+.bottom {
+    background-color: #1b1913;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 20px 20px 10px;
+}
+
+.bottom .left-bottom{
+    padding-left: 20px;
+    display: flex;
+    gap: 18px;
+    font-size: 14px;
+    color :#999896
+}
+
+.bottom .right-bottom {
+    padding-right: 20px;
+    display: flex;
+    gap: 18px;
+    font-size: 14px;
+    color: #999896;
+}
+
+.bottom .right-bottom div{
+    background-color: #26241e;
+    border-radius: 25px;
+}
+
+.bottom .right-bottom div i{
+    padding: 10px;
+}
+
+.bottom .right-bottom div i:hover{
+    background-color: #3a3833;
+    border-radius: 25px;
+}
