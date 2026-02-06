@@ -211,3 +211,38 @@ nav svg{
     color: #999896;
 }
 
+.frontier-section {
+    margin: 150px 10px;
+}
+
+.frontier-section h2{
+    font-size: 26px;
+    font-weight: 400;
+    padding-left: 20px;
+}
+
+.frontier-section .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(378, 1fr));
+}
+
+.frontier-section .cards .card {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: start;
+    padding: 18px 20px;
+}
+
+.frontier-section .cards .card button{
+    all : unset;
+    font-size: 16px;
+    color: #f54e00;
+}
+
+.frontier-section .cards .card div img{
+    max-width: 330px;
+    max-height: 800px;
+    padding-top: 10px   ;
+}
