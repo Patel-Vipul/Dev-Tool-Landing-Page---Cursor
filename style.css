@@ -313,3 +313,27 @@ nav svg{
     max-width: 745px;
 }
 
+.download-section {
+    margin: 150px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.download-section h2{
+    font-size: 72px;
+    font-weight: 400;
+}
+
+.download-section button{
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border:none;
+    background-color: #f0f0f0;
+}
+
+
+
