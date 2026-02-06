@@ -169,4 +169,45 @@ nav svg{
     max-height: 680px;
 }
 
+
 /* founder section  */
+.founders-section{
+    margin: 20px 0px;
+}
+
+.founders-section h2{
+    text-align: center;
+    font-size: 36px;
+}
+
+.founders-section .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(294px, 1fr));
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.founders-section .cards .card{
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 15px;
+}
+
+.founders-section .cards .card .avatar{
+    margin: 60px 0px 10px 0px;
+    display: flex;
+}
+
+.founders-section .cards .card .avatar div{
+    margin-left: 10px;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.founders-section .cards .card .avatar div span{
+    color: #999896;
+}
+
