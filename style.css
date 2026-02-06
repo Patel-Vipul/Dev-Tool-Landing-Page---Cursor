@@ -246,3 +246,70 @@ nav svg{
     max-height: 800px;
     padding-top: 10px   ;
 }
+
+
+/* chanelog-section  */
+.changelog-section .changelog-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(281px, 1fr));
+    gap: 10px;
+    margin: 0px 20px 20px 20px;
+}
+
+.changelog-section .changelog-card{
+    background-color: #1b1913;
+    padding: 20px 20px;
+    border-radius: 5px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.changelog-section .changelog-card div span {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 25px;
+    padding: 1px 8px;
+}
+
+.changelog-section button{
+    all: unset;
+    margin: 0px 0px 20px 20px;
+    color: #f54e00;
+}
+
+/* join section  */
+.join-section {
+    margin: 70px 20px;
+    background-color: #1b1913;
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 7px;
+}
+
+.left-join{
+    min-width: 368px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    padding-left: 20px;
+}
+
+.left-join h3{
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.left-join button{
+    all: unset;
+    font-size: 16px;
+    color: #f54e00;
+}
+
+.right-join img{
+    padding: 18px;
+    max-width: 745px;
+}
+
